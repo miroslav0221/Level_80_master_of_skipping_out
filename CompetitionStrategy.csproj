@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <SkipStrategyContractsProject Condition="'$(SkipStrategyContractsProject)' == ''">../Contracts/Contracts.csproj</SkipStrategyContractsProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(SkipStrategyContractsProject)" />
+  </ItemGroup>
+
+</Project>
